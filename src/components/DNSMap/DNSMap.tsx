@@ -14,7 +14,7 @@ const title = "DNS Mapping for Subdomains (DNSMap)";
 const description_userguide =
     "dnsmap scans a domain for common subdomains using a built-in or an external wordlist (if specified using -w option). " +
     "The internal wordlist has around 1000 words in English and Spanish as ns1, firewall servicios and smtp. " +
-    "So itwill be possible search for smtp.example.com inside example.com automatically. \n\n" +
+    "So it will be possible search for smtp.example.com inside example.com automatically. \n\n" +
     "Step 1: Enter a valid domain to be mapped.\n" +
     "Step 2: Enter a delay between requests. Default is 10 (milliseconds). Can be left blank.\n" +
     "Step 3: Results will be shown below";
@@ -57,7 +57,7 @@ const DNSMap = () => {
                 <TextInput
                     label={"Random delay between requests (default 10)(milliseconds)"}
                     type="number"
-                    {...form.getInputProps("threads")}
+                    {...form.getInputProps("delay")}
                 />
                 <Button type={"submit"}>Start Mapping</Button>
                 <ConsoleWrapper output={output} clearOutputCallback={clearOutput} />
